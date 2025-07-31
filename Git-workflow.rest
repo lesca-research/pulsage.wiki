@@ -64,7 +64,7 @@ Normal Workflow
 |                                                |                                                      |
 +------------------------------------------------+------------------------------------------------------+
 | Before pushing upstream, check that you are    | git fetch origin;                                    |
-| up to date with master branch in main          | git checkout main; git merge origin/main         |
+| up to date with master branch in main          | git checkout main; git merge origin/main             |
 | repository.                                    |                                                      |
 +------------------------------------------------+------------------------------------------------------+
 | If previous command updated your master branch | git checkout new-dev;                                |

@@ -3,7 +3,6 @@ Configuration
 
 The following explains conventions on how to synchronize and contribute to the repository. It follows the feature-branch paradigm.
  
-
 Create a fork on github (once)
 ----------------------------------
 
@@ -112,14 +111,11 @@ Sketch of the workflow::
   ## official repo on Github ##                          ## fork on user account ##
    pulsage:pulsage/main            /_____PR______        __  user:pulsage/my-branch
                                    \                      /\
-              \                                          /
-               \                                        /
-                \                                      /
+               \                                         /
         git pull origin                 git push upstream my-branch
                   \                                 /
                   _\|      ## local repo  ##       /
                origin/main                upstream/my-branch
-
 
 Misc useful commands
 ********************
@@ -132,6 +128,5 @@ Misc useful commands
 * You can also add an alias::
 
    git config --global alias.hist 'log --pretty=format:"%C(auto)%h %ar %d %s %C(bold blue)<%an>%Creset" --decorate --color --graph'
-
    git hist
 

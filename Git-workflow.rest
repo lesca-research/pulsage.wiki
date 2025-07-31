@@ -64,11 +64,11 @@ Normal Workflow
 |                                                |                                                      |
 +------------------------------------------------+------------------------------------------------------+
 | Before pushing upstream, check that you are    | git fetch origin;                                    |
-| up to date with master branch in main          | git checkout master; git merge origin/master         |
+| up to date with master branch in main          | git checkout main; git merge origin/main         |
 | repository.                                    |                                                      |
 +------------------------------------------------+------------------------------------------------------+
 | If previous command updated your master branch | git checkout new-dev;                                |
-| rebase your feature branch on master.          | git rebase master                                    |
+| rebase your feature branch on master.          | git rebase main                                      |
 | Resolve conflicts if any.                      |                                                      |
 +------------------------------------------------+------------------------------------------------------+
 | When the feature is ready to publish           | git push upstream new-dev                            |
@@ -97,7 +97,7 @@ Normal Workflow
 +------------------------------------------------+------------------------------------------------------+
 | Once PR is treated, if merge occured           | git cmds:                                            |
 |                                                |                                                      |
-| - switch to master branch                      | - git checkout master                                |
+| - switch to master branch                      | - git checkout main                                  |
 | - update master from official repo             | - git pull origin                                    |
 +------------------------------------------------+------------------------------------------------------+
 | Close the dev of the new feature               | git cmds:                                            |
